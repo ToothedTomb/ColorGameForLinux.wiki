@@ -1,1 +1,1 @@
-Welcome to the ColorGameForLinux wiki!
+# Welcome to the ColorGameForLinux wiki!
